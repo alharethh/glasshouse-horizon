@@ -2,7 +2,12 @@
 
 A home screen for LG TVs, for [Glasshouse](https://github.com/rorygallagher2024/glasshouse).
 
-![Horizon: a large clock above a glowing horizon lit yellow for Plex, over a row of app logos](preview.jpg)
+![Horizon in motion: moving along YouTube, Plex, Stremio and Spotify, then opening Spotify](docs/tour.webp)
+
+| | | |
+|---|---|---|
+| ![Horizon on YouTube](docs/still-1.jpg) | ![Horizon on Spotify](docs/still-2.jpg) | ![Horizon opening Spotify](docs/still-3.jpg) |
+| On YouTube | On Spotify | Opening Spotify |
 
 A large clock over the glowing rim of a planet, lit in the colours of the app you're on, brightest just above it. Move along the row and the light follows.
 
